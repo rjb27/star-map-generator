@@ -1,0 +1,4 @@
+*.dat
+*.bsp
+*.png
+__pycache__/
